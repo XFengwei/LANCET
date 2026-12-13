@@ -131,3 +131,17 @@ header { height: 120px; }
 /* A row of buttons (open-source links); wraps on narrow screens. */
 .button-row { display: flex; flex-wrap: wrap; gap: 16px; }
 .open-source-text { margin-top: 24px; }
+
+.resource-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 7%; margin-top: 56px; }
+.resource-logo { display: flex; flex-direction: column; align-items: center; justify-content: center; background: #000; padding: 24px; text-align: center; }
+.resource-logo img { width: 100%; max-width: 380px; height: auto; }
+.resource-logo strong { color: var(--gold); font-weight: 500; }
+.resource-logo small { color: var(--muted); margin-top: 6px; }
+.resource-link { display: block; padding: 24px 0; border-top: 1px solid var(--line); }
+.resource-link h2 { font-size: 32px; margin: 10px 0; }
+.resource-link p { margin: 0; }
+.resource-logo:hover strong, .resource-link:hover h2 { text-decoration: underline; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+@media (max-width: 800px) {
+  .resource-grid { grid-template-columns: 1fr; gap: 32px; }
+  header nav { gap: 8px; flex-wrap: wrap; }
+}
