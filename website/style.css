@@ -149,3 +149,32 @@ header { height: 120px; }
   header nav { gap: 4px 8px; flex-wrap: wrap; justify-content: space-between; }
   header nav a { white-space: nowrap; }
 }
+
+@media screen {
+  html { --footer-height: calc(72px + env(safe-area-inset-bottom, 0px)); scroll-padding-bottom: var(--footer-height); }
+  body { padding-bottom: var(--footer-height); }
+  footer {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 20;
+    height: var(--footer-height);
+    padding: 0 6% env(safe-area-inset-bottom, 0px);
+    background: var(--bg);
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    line-height: 1.35;
+  }
+  footer .logo-brand { width: 68px; height: 60px; }
+  footer .logo-brand img { width: 112px; left: -22px; top: -6px; }
+  footer p { text-align: center; }
+  footer > a:last-child { white-space: nowrap; }
+  .home-page .hero { height: calc(100svh - var(--footer-height)); }
+}
+@media screen and (max-width: 600px) {
+  html { --footer-height: calc(84px + env(safe-area-inset-bottom, 0px)); }
+  footer { display: grid; grid-template-columns: 68px 1fr; gap: 2px 14px; align-content: center; }
+  footer .logo-brand { grid-row: span 2; }
+  footer p { text-align: left; font-size: 11px; align-self: end; }
+  footer > a:last-child { align-self: start; }
+}
