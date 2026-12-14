@@ -1,9 +1,13 @@
 # LANCET
 
-LANCET is a Python toolkit and task framework for the analysis of a single
-target, the G316 filament (IRDC 316.8). Because there is only one target, its
-name is not repeated in package, configuration or output names. LANCET Paper I
-is published; Paper II is under revision.
+This repository contains the Python code and analysis workflows used in the
+[LANCET project](https://xfengwei.github.io/LANCET/) papers. We study how dense
+gas evolves and assembles into stars and clusters along the G316.8 filament.
+
+[Paper I](https://scixplorer.org/abs/2026A%26A...708A.251X/abstract) was published
+in *Astronomy & Astrophysics*.
+[Paper II](https://scixplorer.org/abs/2026arXiv261138163X/abstract) has been
+accepted for publication in the same journal.
 
 ## AI assistance
 
@@ -79,3 +83,12 @@ file with its origin and the tasks that read it. In short:
 
 `ProjectPaths` finds the repository root from `pyproject.toml`, so commands do
 not depend on the folder name or the working directory.
+
+## Acknowledgements
+
+If you use this code in your research, please cite both LANCET papers.
+
+- **Paper I** — Xu et al. (2026), [Capture the evolution of dense gas in 14-parsec filament G316.8](https://scixplorer.org/abs/2026A%26A...708A.251X/abstract), *A&A*, **708**, A251.
+- **Paper II** — Xu et al. (2026), [Hierarchical mass assembly from filamentary clouds to dense cores in G316.8](https://scixplorer.org/abs/2026arXiv261138163X/abstract), accepted for publication in *A&A* ([arXiv:2611.38163](https://arxiv.org/abs/2611.38163)).
+
+**Contact** — Fengwei Xu (PI) · [fengweilookuper@gmail.com](mailto:fengweilookuper@gmail.com)
