@@ -143,7 +143,9 @@ header { height: 120px; }
 .resource-link { display: block; padding: 24px 0; border-top: 1px solid var(--line); }
 .resource-link h2 { font-size: 32px; margin: 10px 0; }
 .resource-link p { margin: 0; }
-.logo-pair a:hover, .resource-link:hover h2 { text-decoration: underline; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+.resource-link:hover, .resource-link:focus-visible { text-decoration: none; color: inherit; }
+.resource-link h2 span:hover, .resource-link:focus-visible h2 span { color: var(--gold); }
+.logo-pair a:hover, .resource-link h2 span:hover, .resource-link:focus-visible h2 span { text-decoration: underline; text-underline-offset: .2em; text-decoration-thickness: 1px; }
 @media (max-width: 800px) {
   .resource-grid { grid-template-columns: 1fr; gap: 32px; }
   header nav { gap: 4px 8px; flex-wrap: wrap; justify-content: space-between; }
