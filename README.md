@@ -18,7 +18,7 @@ accepted for publication in the same journal.
 
 ## AI assistance
 
-OpenAI Codex assisted with the development of LANCET and its website.
+OpenAI Codex and Claude assisted with the development of LANCET and its website.
 
 ## Repository layout
 
