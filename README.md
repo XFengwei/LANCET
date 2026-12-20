@@ -1,4 +1,11 @@
-# LANCET
+<p align="center">
+  <a href="https://xfengwei.github.io/LANCET/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="website/assets/lancet-logo-white-transparent.png">
+      <img src="website/assets/lancet-logo-black-transparent.png" alt="LANCET" width="300">
+    </picture>
+  </a>
+</p>
 
 This repository contains the Python code and analysis workflows used in the
 [LANCET project](https://xfengwei.github.io/LANCET/) papers. We study how dense
@@ -11,8 +18,7 @@ accepted for publication in the same journal.
 
 ## AI assistance
 
-Development of LANCET and its website has been assisted by OpenAI Codex and
-Claude.
+OpenAI Codex assisted with the development of LANCET and its website.
 
 ## Repository layout
 
