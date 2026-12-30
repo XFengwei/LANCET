@@ -1,0 +1,33 @@
+.paper-link[data-draft] {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+.paper-link[data-draft]:hover { text-decoration: underline; text-underline-offset: .25em; }
+#draft-access {
+  width: min(440px, 92vw);
+  padding: 44px 32px 32px;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  text-align: center;
+}
+#draft-access::backdrop { background: rgb(0 0 0 / 80%); }
+#draft-access button { color: inherit; cursor: pointer; }
+.draft-close { position: absolute; top: 8px; right: 12px; font-size: 24px; background: none; border: 0; }
+#draft-access input {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  padding: 10px;
+  font: inherit;
+  color: inherit;
+  background: #121820;
+  border: 1px solid var(--line);
+}
+#draft-access [role="alert"] { color: var(--gold); font-size: 14px; margin: 0; }
+#draft-access .button { background: transparent; color: var(--gold); }
+.draft-welcome img { width: 65%; height: auto; }
+.draft-welcome p { margin: 0; color: var(--text); font-size: 20px; }
